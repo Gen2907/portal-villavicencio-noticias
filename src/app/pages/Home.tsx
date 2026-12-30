@@ -38,17 +38,17 @@ export function Home() {
           </div>
         </article>
 
-        <aside className="bg-slate-950 p-6 text-white">
-          <h2 className="border-b border-slate-700 pb-3 font-serif text-2xl font-bold">
+        <aside className="rounded-[28px] border border-white/70 bg-gradient-to-br from-[#102A43] via-[#153E5C] to-[#0F766E] p-7 text-white shadow-[0_24px_60px_rgba(16,42,67,0.22)] backdrop-blur-xl">
+          <h2 className="border-b border-white/20 pb-4 font-serif text-2xl font-bold">
             Lo más leído
           </h2>
           <ol className="mt-2">
             {popularNews.map((title, index) => (
               <li
                 key={title}
-                className="grid grid-cols-[32px_1fr] gap-3 border-b border-slate-800 py-5"
+                className="grid grid-cols-[32px_1fr] gap-3 border-b border-white/10 py-5 transition-colors hover:text-[#67E8F9]"
               >
-                <span className="font-serif text-2xl font-bold text-red-500">
+                <span className="font-serif text-2xl font-bold text-[#67E8F9]">
                   {index + 1}
                 </span>
                 <p className="font-semibold leading-6">{title}</p>

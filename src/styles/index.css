@@ -1,3 +1,84 @@
 @import './fonts.css';
 @import './tailwind.css';
 @import './theme.css';
+
+/* Public newspaper palette: warm paper, clear white surfaces and vivid aqua. */
+:root {
+  --paper: #f3ead9;
+  --ink: #102a43;
+  --aqua: #14b8a6;
+  --aqua-light: #67e8f9;
+  --white: #ffffff;
+}
+
+body {
+  background: var(--paper);
+  color: var(--ink);
+}
+
+[class~="bg-[#4361EE]"] {
+  background-color: #102a43 !important;
+}
+
+[class~="bg-[#4CC9F0]"] {
+  background-color: #14b8a6 !important;
+}
+
+[class~="bg-[#F8F9FA]"] {
+  background-color: #ffffff !important;
+}
+
+[class~="text-[#4361EE]"] {
+  color: #0f766e !important;
+}
+
+[class~="text-[#4CC9F0]"] {
+  color: #14b8a6 !important;
+}
+
+[class~="text-[#212529]"] {
+  color: #102a43 !important;
+}
+
+[class~="border-[#4361EE]"],
+[class~="border-[#4361EE]/10"],
+[class~="border-[#4361EE]/20"],
+[class~="border-[#4361EE]/30"],
+[class~="border-[#4361EE]/50"] {
+  border-color: #14b8a6 !important;
+}
+
+[class~="ring-[#4361EE]"] {
+  --tw-ring-color: #14b8a6 !important;
+}
+
+[class~="hover:bg-[#4361EE]:hover"] {
+  background-color: #102a43 !important;
+}
+
+[class~="hover:bg-[#4CC9F0]:hover"] {
+  background-color: #14b8a6 !important;
+}
+
+[class~="hover:text-[#4361EE]:hover"] {
+  color: #0f766e !important;
+}
+
+[class~="hover:text-[#4CC9F0]:hover"] {
+  color: #14b8a6 !important;
+}
+
+[class~="rounded-xl"],
+[class~="rounded-2xl"] {
+  border-radius: 1.25rem;
+}
+
+article,
+aside,
+form,
+[class~="bg-white"] {
+  transition:
+    box-shadow 220ms ease,
+    border-color 220ms ease,
+    transform 220ms ease;
+}
