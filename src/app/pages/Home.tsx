@@ -1,0 +1,104 @@
+import { Link } from "react-router";
+import { ArrowRight, Radio } from "lucide-react";
+import { NewsCard } from "../components/NewsCard";
+import { leadNews, latestNews, popularNews } from "../../data/news";
+
+export function Home() {
+  return (
+    <div className="space-y-10">
+      <section className="border-y border-slate-300 py-3">
+        <div className="flex flex-wrap items-center gap-3 text-sm">
+          <span className="inline-flex items-center gap-2 rounded-sm bg-red-700 px-3 py-1 font-bold uppercase tracking-widest text-white">
+            <Radio size={14} />
+            Última hora
+          </span>
+          <p className="font-medium text-slate-700">
+            Información local presentada como contenido demostrativo.
+          </p>
+        </div>
+      </section>
+
+      <section className="grid gap-8 lg:grid-cols-[minmax(0,1fr)_340px]">
+        <article className="border-b-4 border-slate-950 pb-8">
+          <p className="mb-4 text-sm font-bold uppercase tracking-[0.22em] text-red-700">
+            {leadNews.section}
+          </p>
+          <h1 className="max-w-4xl font-serif text-4xl font-bold leading-[1.05] text-slate-950 md:text-6xl">
+            {leadNews.title}
+          </h1>
+          <p className="mt-6 max-w-3xl text-lg leading-8 text-slate-600">
+            {leadNews.summary}
+          </p>
+          <div className="mt-7 flex items-center gap-4 border-t border-slate-200 pt-5 text-sm">
+            <span className="font-bold uppercase tracking-wide text-slate-800">
+              Redacción
+            </span>
+            <span className="text-slate-400">•</span>
+            <span className="text-slate-500">{leadNews.published}</span>
+          </div>
+        </article>
+
+        <aside className="bg-slate-950 p-6 text-white">
+          <h2 className="border-b border-slate-700 pb-3 font-serif text-2xl font-bold">
+            Lo más leído
+          </h2>
+          <ol className="mt-2">
+            {popularNews.map((title, index) => (
+              <li
+                key={title}
+                className="grid grid-cols-[32px_1fr] gap-3 border-b border-slate-800 py-5"
+              >
+                <span className="font-serif text-2xl font-bold text-red-500">
+                  {index + 1}
+                </span>
+                <p className="font-semibold leading-6">{title}</p>
+              </li>
+            ))}
+          </ol>
+        </aside>
+      </section>
+
+      <section>
+        <div className="mb-6 flex items-end justify-between border-b-2 border-slate-950 pb-3">
+          <h2 className="font-serif text-3xl font-bold text-slate-950">
+            Noticias recientes
+          </h2>
+          <Link
+            to="/noticias"
+            className="hidden items-center gap-2 text-sm font-bold uppercase tracking-widest text-red-700 sm:flex"
+          >
+            Ver secciones
+            <ArrowRight size={16} />
+          </Link>
+        </div>
+        <div className="grid gap-5 md:grid-cols-3">
+          {latestNews.map((item) => (
+            <NewsCard key={item.id} item={item} />
+          ))}
+        </div>
+      </section>
+
+      <section className="grid gap-6 bg-slate-100 p-7 md:grid-cols-[1fr_auto] md:items-center">
+        <div>
+          <p className="text-xs font-bold uppercase tracking-[0.22em] text-red-700">
+            Participación ciudadana
+          </p>
+          <h2 className="mt-2 font-serif text-3xl font-bold text-slate-950">
+            Conecta con tu comunidad
+          </h2>
+          <p className="mt-2 max-w-2xl text-slate-600">
+            Explora el módulo de reportes con información de prueba y sin datos
+            personales reales.
+          </p>
+        </div>
+        <Link
+          to="/denuncias"
+          className="inline-flex items-center justify-center gap-2 bg-red-700 px-6 py-3 font-bold text-white hover:bg-red-800"
+        >
+          Ver módulo
+          <ArrowRight size={18} />
+        </Link>
+      </section>
+    </div>
+  );
+}

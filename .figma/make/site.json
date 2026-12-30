@@ -1,0 +1,11 @@
+{
+  "title": "Portal villavicencio/borrador",
+  "description": "This digital newspaper platform offers users a vibrant space for news and articles, featuring a sleek design with a green, white, and black color scheme.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
