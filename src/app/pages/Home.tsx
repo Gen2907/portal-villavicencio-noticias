@@ -38,7 +38,7 @@ export function Home() {
           </div>
         </article>
 
-        <aside className="rounded-[28px] border border-white/70 bg-gradient-to-br from-[#102A43] via-[#153E5C] to-[#0F766E] p-7 text-white shadow-[0_24px_60px_rgba(16,42,67,0.22)] backdrop-blur-xl">
+        <aside className="rounded-[28px] border border-white/70 bg-gradient-to-br from-[#2B2723] via-[#46413A] to-[#6B6258] p-7 text-white shadow-[0_24px_60px_rgba(24,22,20,0.18)] backdrop-blur-xl">
           <h2 className="border-b border-white/20 pb-4 font-serif text-2xl font-bold">
             Lo más leído
           </h2>
@@ -46,9 +46,9 @@ export function Home() {
             {popularNews.map((title, index) => (
               <li
                 key={title}
-                className="grid grid-cols-[32px_1fr] gap-3 border-b border-white/10 py-5 transition-colors hover:text-[#67E8F9]"
+                className="grid grid-cols-[32px_1fr] gap-3 border-b border-white/10 py-5 transition-colors hover:text-[#F0C98A]"
               >
-                <span className="font-serif text-2xl font-bold text-[#67E8F9]">
+                <span className="font-serif text-2xl font-bold text-[#F0C98A]">
                   {index + 1}
                 </span>
                 <p className="font-semibold leading-6">{title}</p>

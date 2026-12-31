@@ -5,9 +5,10 @@
 /* Public newspaper palette: warm paper, clear white surfaces and vivid aqua. */
 :root {
   --paper: #f3ead9;
-  --ink: #102a43;
-  --aqua: #14b8a6;
-  --aqua-light: #67e8f9;
+  --ink: #181614;
+  --accent: #3e4a55;
+  --warm-accent: #a66a36;
+  --warm-highlight: #f0c98a;
   --white: #ffffff;
 }
 
@@ -17,11 +18,11 @@ body {
 }
 
 [class~="bg-[#4361EE]"] {
-  background-color: #102a43 !important;
+  background-color: #181614 !important;
 }
 
 [class~="bg-[#4CC9F0]"] {
-  background-color: #14b8a6 !important;
+  background-color: #3e4a55 !important;
 }
 
 [class~="bg-[#F8F9FA]"] {
@@ -29,15 +30,15 @@ body {
 }
 
 [class~="text-[#4361EE]"] {
-  color: #0f766e !important;
+  color: #3e4a55 !important;
 }
 
 [class~="text-[#4CC9F0]"] {
-  color: #14b8a6 !important;
+  color: #a66a36 !important;
 }
 
 [class~="text-[#212529]"] {
-  color: #102a43 !important;
+  color: #181614 !important;
 }
 
 [class~="border-[#4361EE]"],
@@ -45,27 +46,27 @@ body {
 [class~="border-[#4361EE]/20"],
 [class~="border-[#4361EE]/30"],
 [class~="border-[#4361EE]/50"] {
-  border-color: #14b8a6 !important;
+  border-color: #3e4a55 !important;
 }
 
 [class~="ring-[#4361EE]"] {
-  --tw-ring-color: #14b8a6 !important;
+  --tw-ring-color: #3e4a55 !important;
 }
 
 [class~="hover:bg-[#4361EE]:hover"] {
-  background-color: #102a43 !important;
+  background-color: #181614 !important;
 }
 
 [class~="hover:bg-[#4CC9F0]:hover"] {
-  background-color: #14b8a6 !important;
+  background-color: #3e4a55 !important;
 }
 
 [class~="hover:text-[#4361EE]:hover"] {
-  color: #0f766e !important;
+  color: #3e4a55 !important;
 }
 
 [class~="hover:text-[#4CC9F0]:hover"] {
-  color: #14b8a6 !important;
+  color: #a66a36 !important;
 }
 
 [class~="rounded-xl"],
