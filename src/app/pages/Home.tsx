@@ -8,7 +8,7 @@ export function Home() {
     <div className="space-y-10">
       <section className="border-y border-slate-300 py-3">
         <div className="flex flex-wrap items-center gap-3 text-sm">
-          <span className="inline-flex items-center gap-3 rounded-md border-2 border-[#181614] bg-[#181614] px-5 py-2.5 text-lg font-black uppercase tracking-[0.16em] text-white shadow-[0_8px_22px_rgba(24,22,20,0.18)]">
+          <span className="inline-flex items-center gap-3 rounded-md border-2 border-[#B91C1C] bg-[#B91C1C] px-5 py-2.5 text-lg font-black uppercase tracking-[0.16em] text-white shadow-[0_8px_22px_rgba(185,28,28,0.28)]">
             <Radio size={22} />
             Última hora
           </span>
