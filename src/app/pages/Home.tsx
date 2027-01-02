@@ -39,19 +39,28 @@ export function Home() {
         </article>
 
         <aside className="rounded-[28px] border border-white bg-[linear-gradient(145deg,#ffffff_0%,#ffffff_68%,#edf6fa_100%)] p-7 text-[#181614] shadow-[0_24px_60px_rgba(24,22,20,0.12),0_0_55px_rgba(125,179,204,0.16)] backdrop-blur-xl">
-          <h2 className="border-b border-[#b9d7e5]/70 pb-4 font-serif text-2xl font-bold text-[#181614]">
-            Lo más leído
-          </h2>
+          <div className="flex items-center gap-3 border-b-4 border-[#7daec6] pb-4">
+            <span aria-hidden="true" className="text-3xl">◆</span>
+            <h2 className="font-serif text-3xl font-black uppercase leading-none tracking-[0.08em] text-[#181614] md:text-4xl">
+              Lo más leído
+            </h2>
+            <span aria-hidden="true" className="ml-auto text-2xl">★</span>
+          </div>
           <ol className="mt-2">
             {popularNews.map((title, index) => (
               <li
                 key={title}
                 className="grid grid-cols-[32px_1fr] gap-3 border-b border-[#dcebf2]/80 py-5 transition-colors hover:text-[#4c7890]"
               >
-                <span className="font-serif text-2xl font-bold text-[#7daec6]">
+                <span className="font-serif text-3xl font-black text-[#4c7890]">
                   {index + 1}
                 </span>
-                <p className="font-semibold leading-6">{title}</p>
+                <p className="flex items-start gap-2 text-lg font-black uppercase leading-6 tracking-wide">
+                  <span aria-hidden="true" className="mt-0.5 text-[#7daec6]">
+                    {index === 0 ? "●" : index === 1 ? "▲" : "■"}
+                  </span>
+                  <span>{title}</span>
+                </p>
               </li>
             ))}
           </ol>
