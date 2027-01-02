@@ -8,8 +8,8 @@ export function Home() {
     <div className="space-y-10">
       <section className="border-y border-slate-300 py-3">
         <div className="flex flex-wrap items-center gap-3 text-sm">
-          <span className="inline-flex items-center gap-2 rounded-sm bg-red-700 px-3 py-1 font-bold uppercase tracking-widest text-white">
-            <Radio size={14} />
+          <span className="inline-flex items-center gap-3 rounded-md border-2 border-[#181614] bg-[#181614] px-5 py-2.5 text-lg font-black uppercase tracking-[0.16em] text-white shadow-[0_8px_22px_rgba(24,22,20,0.18)]">
+            <Radio size={22} />
             Última hora
           </span>
           <p className="font-medium text-slate-700">
